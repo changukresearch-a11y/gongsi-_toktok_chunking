@@ -1,0 +1,25 @@
+# --- Web / API ---
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+pydantic==2.10.4
+pydantic-settings==2.7.1
+python-multipart==0.0.20
+
+# --- Agent framework ---
+crewai==0.86.0
+
+# --- LLM (Claude via litellm, CrewAI 내부에서 사용) ---
+anthropic==0.42.0
+
+# --- RAG ---
+chromadb==0.5.23
+sentence-transformers==3.3.1   # BGE-m3 (dense) 임베딩 - 로컬 구동
+FlagEmbedding==1.3.3           # BGE-m3 하이브리드(dense+sparse) - 추후 확장용
+
+# --- 데이터 연동 ---
+httpx==0.28.1                  # OpenDART / ECOS REST 호출
+pypdf==5.1.0                   # 공시 PDF 파싱 (대체 데이터 경로)
+beautifulsoup4==4.12.3         # 공시 HTML/XML 정리
+
+# --- 유틸 ---
+python-dotenv==1.0.1
